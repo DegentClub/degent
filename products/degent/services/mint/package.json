@@ -14,19 +14,19 @@
     "@bsh/inscription": "workspace:*",
     "@bsh/degent-mint-sdk": "workspace:*",
     "hono": "^4.13.8",
-    "@hono/node-server": "^2.1.1",
-    "@noble/hashes": "^2.4.0",
-    "@noble/curves": "^2.4.0",
-    "@scure/btc-signer": "^2.4.1",
-    "@scure/base": "^2.4.0",
+    "@hono/node-server": "^2.1.13",
+    "@noble/hashes": "^2.5.1",
+    "@noble/curves": "^2.5.1",
+    "@scure/btc-signer": "^2.5.0",
+    "@scure/base": "^2.5.1",
     "@anthropic-ai/sdk": "^0.128.0",
     "@bsh/events": "workspace:*"
   },
   "devDependencies": {
     "typescript": "^5",
-    "vitest": "^5.0.1",
+    "vitest": "^5.1.2",
     "@types/node": "^22",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "yaml": "^2.9.1"
   }
 }
